@@ -45,6 +45,12 @@ The questionnaire was five questions answered in written form by each participan
 
 The results of the independent samples t-test (SPSS,IBM) revealed a significant difference between the students non athletes and student athletes, t(98)=9.939, p=.000. The student non athletes (M=.06, SD=.240) had a significantly lower mean indicating a lower prevalence rate of eating disorders compared to the student athletes (M=2.12, SD=1.612).   
 
+**Group Statistics**
+|Group|N|Mean|Std. Deviation|Std. Mean Error|
+|---|---|---|---|---|
+|Student non-athlete|50|.06|.240|.034|
+|Student athlete|50|2.12|1.612|.228|
+
 **DISCUSSION**
 
 The objective of this study was to determine if there was a difference of eating disorder prevalence between student athletes and student non athletes. The hypothesis that eating disorders are greater among student athletes than student non athletes has been confirmed. The results indicated that significantly more student athletes had eating disorders than student non athletes. 
@@ -58,8 +64,7 @@ The results from this study, strongly indicate that the prevalence rate of eatin
 
 One limitation of this study, was the small sample size used. There were 100 participants from state university schools across the United States. Not only was the sample size small, but the study did not account for different sports represented by athletes in the experiment. 
 Another limitation of the study is that it did not take into consideration, the amount of years student athletes played a sport at the collegiate level, or if student non athletes participated in any type of physical activity.
-Despite these limitations, the results have implications for individuals working or participating in the athletic field. It brings awareness that athletes may be at greater risk than non athletes in developing eating disorders. Knowing this information can help individuals working in a coaching or similar position to educate athletes on proper nutrition, and know when athletes should seek professional help for an eating disorder. 
-
+Despite these limitations, the results have implications for individuals working or participating in the athletic field. It brings awareness that athletes may be at greater risk than non athletes in developing eating disorders. Knowing this information can help individuals working in a coaching or similar position to educate athletes on proper nutrition, and know when athletes should seek professional help for an eating disorder.
 
 
 
