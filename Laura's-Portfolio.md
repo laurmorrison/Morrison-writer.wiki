@@ -88,6 +88,8 @@ Torres-McGehee, T. M., Monsma, E. V., Gay, J. L., Minton, D. M., & Mady-Foster, 
 Collegiate Athletic Association Division I varsity equestrian athletes. Journal Of Athletic
 Training, 46(4), 431-437.
 
+[morrisonlaura4031@gmail.com](mailto:morrisonlaura4031@gmail.com)
+
 
 
 
