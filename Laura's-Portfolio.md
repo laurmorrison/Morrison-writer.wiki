@@ -51,6 +51,8 @@ The results of the independent samples t-test (SPSS,IBM) revealed a significant 
 |Student non-athlete|50|.06|.240|.034|
 |Student athlete|50|2.12|1.612|.228|
 
+[This is a table of the independent samples test results ](https://github.com/laurmorrison/Morrison-writer/blob/main/Screenshot%202022-07-18%208.42.22%20PM.png)
+
 **DISCUSSION**
 
 The objective of this study was to determine if there was a difference of eating disorder prevalence between student athletes and student non athletes. The hypothesis that eating disorders are greater among student athletes than student non athletes has been confirmed. The results indicated that significantly more student athletes had eating disorders than student non athletes. 
