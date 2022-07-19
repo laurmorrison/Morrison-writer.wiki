@@ -1,4 +1,8 @@
-# Student Athletes and Eating Disorders
+# Table of Contents
+1. [Student Athletes and Eating Disorders](#Student-Athletes-and-Eating-Disorders)
+
+
+# Student Athletes and Eating Disorders 
 ## Research Project for SUNY Fredonia
 
 **_Abstract_**: _**objective**_: Previous research suggests that there is a greater prevalence of eating disorders among student athletes than student non athletes. Studies also suggest that eating disorders are more prevalent among female student athletes than male student athletes. The objective of this study was to determine if there is a difference of eating disorder prevalence rates between student athletes and student non athletes in 2015. A 5 question eating survey was used to determine if there was a difference of eating disorder prevalence among students non athletes vs student athletes. Design: students (N=100) were 50 student non athletes and 50 student athletes randomly selected from 20 state schools in the United States.  Participants completed a SCOFF survey.  Results: Results indicate that student athletes had significantly higher rates of disordered eating as classified by the SCOFF than student non athletes, t(98)=8.939, p=.000. Conclusion: Results from this study may offer valuable insight into requiring nutrition education, and body image programs to student athletes. 
